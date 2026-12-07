@@ -79,9 +79,10 @@
     [self applyGatewayQaMode:^{
         UIViewController *checkout = [QuadPayVirtualCheckoutViewController startCheckoutWithResult:[self checkoutDetails]
                                                                                          completion:^(QuadPayCheckoutResult *result) {
-            // The SDK has already dismissed checkout. The result's description leaves out the token, so it's safe to log.
-            NSLog(@"QuadPay checkout result: %@", result);
-            [self showResultAlert:result];
+            // The SDK has already dismissed checkout.
+            NSString *details = [self copyableDetailsForResult:result];
+            NSLog(@"QuadPay checkout result:\n%@", details);
+            [self showResultAlert:result details:details];
         }];
         [self presentViewController:checkout animated:YES completion:nil];
     }];
@@ -156,7 +157,7 @@
     }];
 }
 
-- (void)showResultAlert:(QuadPayCheckoutResult *)result {
+- (void)showResultAlert:(QuadPayCheckoutResult *)result details:(NSString *)details {
     NSString *title = @"Checkout Cancelled";
     NSString *message = result.error.message ?: @"";
     if (result.outcome == QuadPayCheckoutOutcomeSuccess) {
@@ -171,8 +172,61 @@
     UIAlertController *alert = [UIAlertController alertControllerWithTitle:title
                                                                    message:message
                                                             preferredStyle:UIAlertControllerStyleAlert];
-    [alert addAction:[UIAlertAction actionWithTitle:@"OK" style:UIAlertActionStyleDefault handler:nil]];
+    [alert addAction:[UIAlertAction actionWithTitle:@"Copy Details" style:UIAlertActionStyleDefault handler:^(UIAlertAction *action) {
+        UIPasteboard.generalPasteboard.string = details;
+    }]];
+    [alert addAction:[UIAlertAction actionWithTitle:@"OK" style:UIAlertActionStyleCancel handler:nil]];
     [self presentViewController:alert animated:YES completion:nil];
+}
+
+/*
+    The result as JSON, ready to paste into a ticket or chat. It leaves out the token, CVC,
+    full card number, and the cardholder and customer details.
+ */
+- (NSString *)copyableDetailsForResult:(QuadPayCheckoutResult *)result {
+    NSString *outcome = @"cancelled";
+    if (result.outcome == QuadPayCheckoutOutcomeSuccess) {
+        outcome = @"success";
+    } else if (result.outcome == QuadPayCheckoutOutcomeFailure) {
+        outcome = @"failure";
+    }
+
+    NSMutableDictionary *details = [NSMutableDictionary dictionary];
+    details[@"outcome"] = outcome;
+    details[@"checkoutId"] = result.checkoutId;
+    details[@"orderId"] = result.orderId ?: [NSNull null];
+    details[@"environment"] = [QuadPay sharedInstance].environment ?: [NSNull null];
+
+    QuadPayTokenizedPayment *tokenized = result.payment.tokenized;
+    QuadPayCard *card = result.payment.card;
+    if (tokenized) {
+        details[@"payment"] = @{
+            @"type": @"tokenized",
+            @"provider": tokenized.provider,
+            @"brand": tokenized.brand,
+            @"last4": tokenized.last4,
+            @"expiryMonth": tokenized.expiryMonth,
+            @"expiryYear": tokenized.expiryYear,
+            @"includesCvc": @(tokenized.cvc != nil),
+        };
+    } else if (card) {
+        NSString *number = card.number ?: @"";
+        details[@"payment"] = @{
+            @"type": @"raw_card",
+            @"brand": card.brand ?: @"",
+            @"last4": number.length >= 4 ? [number substringFromIndex:number.length - 4] : @"",
+            @"expirationMonth": card.expirationMonth ?: [NSNull null],
+            @"expirationYear": card.expirationYear ?: [NSNull null],
+        };
+    }
+    if (result.error) {
+        details[@"error"] = @{ @"code": result.error.code, @"message": result.error.message };
+    }
+
+    NSData *json = [NSJSONSerialization dataWithJSONObject:details
+                                                   options:NSJSONWritingPrettyPrinted | NSJSONWritingSortedKeys
+                                                     error:NULL];
+    return [[NSString alloc] initWithData:json encoding:NSUTF8StringEncoding] ?: @"";
 }
 
 // Shows enough to recognise the payment without showing the token or card number.
