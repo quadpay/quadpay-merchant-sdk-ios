@@ -9,6 +9,7 @@
 #import "ExceptionMessage.h"
 #import "VirtualCheckoutSuccessfulMessage.h"
 #import "CheckoutCancelledMessage.h"
+#import "QuadPayCheckoutResult.h"
 
 @protocol QuadPayVirtualCheckoutDelegate;
 
@@ -32,6 +33,19 @@ NS_SWIFT_NAME(setDetails(details:));
 
 + (QuadPayVirtualCheckoutViewController *)startCheckout:(id<QuadPayVirtualCheckoutDelegate>)delegate details:(QuadPayCheckoutDetails*) details
 NS_SWIFT_NAME(start(delegate:details:));
+
+/**
+ Starts a virtual checkout that reports its outcome through `completion` instead of a delegate.
+
+ Present the returned view controller modally. It has a Close button and can't be swiped away. When checkout ends,
+ the SDK dismisses it and then calls `completion` once, on the main thread, with a success, failure or cancellation.
+
+ Call `-[QuadPay initialize:environment:locale:]` first, and set `merchantReference` and an amount above zero on
+ `details`. Without them the screen closes straight away and `completion` reports `QuadPayCheckoutErrorCodeCheckoutFailed`.
+ */
++ (UIViewController *)startCheckoutWithResult:(QuadPayCheckoutDetails *)details
+                                   completion:(void (^)(QuadPayCheckoutResult *result))completion
+NS_SWIFT_NAME(startCheckoutWithResult(details:completion:));
 
 @end
 

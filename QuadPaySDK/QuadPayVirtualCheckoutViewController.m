@@ -1,4 +1,5 @@
 #import "QuadPayVirtualCheckoutViewController.h"
+#import "QuadPayVirtualCheckoutV2ViewController.h"
 
 @interface QuadPayVirtualCheckoutViewController ()
 
@@ -21,6 +22,11 @@
     QuadPayVirtualCheckoutViewController* vc = [[self alloc] initWithDelegate:delegate];
     [vc setDetails:details];
     return vc;
+}
+
++ (UIViewController *)startCheckoutWithResult:(QuadPayCheckoutDetails *)details
+                                   completion:(void (^)(QuadPayCheckoutResult *))completion {
+    return [QuadPayVirtualCheckoutV2ViewController navigationControllerWithDetails:details completion:completion];
 }
 
 - (void)setDetails:(QuadPayCheckoutDetails *)newDetails {
