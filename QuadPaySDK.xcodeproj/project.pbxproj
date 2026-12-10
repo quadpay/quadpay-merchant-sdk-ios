@@ -21,6 +21,7 @@
 		106DA9E02A12437800A7E2DC /* MerchantConfigResource.swift in Sources */ = {isa = PBXBuildFile; fileRef = 106DA9DF2A12437800A7E2DC /* MerchantConfigResource.swift */; };
 		106DA9E22A12480200A7E2DC /* RNPaymentWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 106DA9E12A12480200A7E2DC /* RNPaymentWidget.swift */; };
 		106DA9EB2A1C037A00A7E2DC /* Constants.swift in Sources */ = {isa = PBXBuildFile; fileRef = 106DA9EA2A1C037A00A7E2DC /* Constants.swift */; };
+		1562E6C69A4028B240FA2200 /* QuadPayCheckoutResult.m in Sources */ = {isa = PBXBuildFile; fileRef = 98524D372BEC122C9982A63B /* QuadPayCheckoutResult.m */; };
 		251EC4932469D64300679E88 /* QuadPaySDK.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 251EC4892469D64300679E88 /* QuadPaySDK.framework */; };
 		251EC4982469D64300679E88 /* QuadPaySDKVirtualCheckoutTests.m in Sources */ = {isa = PBXBuildFile; fileRef = 251EC4972469D64300679E88 /* QuadPaySDKVirtualCheckoutTests.m */; };
 		251EC49A2469D64300679E88 /* QuadPaySDK.h in Headers */ = {isa = PBXBuildFile; fileRef = 251EC48C2469D64300679E88 /* QuadPaySDK.h */; settings = {ATTRIBUTES = (Public, ); }; };
@@ -54,7 +55,20 @@
 		251EC4EB247313F900679E88 /* VirtualCheckoutSuccessfulMessage.m in Sources */ = {isa = PBXBuildFile; fileRef = 251EC4E9247313F900679E88 /* VirtualCheckoutSuccessfulMessage.m */; };
 		251EC4EE2473262200679E88 /* QuadPayURLBuilder.h in Headers */ = {isa = PBXBuildFile; fileRef = 251EC4EC2473262200679E88 /* QuadPayURLBuilder.h */; settings = {ATTRIBUTES = (Public, ); }; };
 		251EC4EF2473262200679E88 /* QuadPayURLBuilder.m in Sources */ = {isa = PBXBuildFile; fileRef = 251EC4ED2473262200679E88 /* QuadPayURLBuilder.m */; };
+		4AC859721FA0BD100AD7608D /* QuadPayCheckoutResultParser.m in Sources */ = {isa = PBXBuildFile; fileRef = C12B2536AB1ABD41A5DC9DE7 /* QuadPayCheckoutResultParser.m */; };
 		511FF2484917C28883707F24 /* Pods_QuadPaySDK_QuadPaySDKTests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 46789CD88D005844E7A0888A /* Pods_QuadPaySDK_QuadPaySDKTests.framework */; };
+		57016671ACDBBC0839C23642 /* QuadPayVirtualCheckoutV2Tests.m in Sources */ = {isa = PBXBuildFile; fileRef = 3BD5C1DE02AF6C0021389195 /* QuadPayVirtualCheckoutV2Tests.m */; };
+		6126182407DED617BF846859 /* QuadPayURLBuilderTests.m in Sources */ = {isa = PBXBuildFile; fileRef = A793EC7D540B6B0173CF7817 /* QuadPayURLBuilderTests.m */; };
+		6E07DEADD388F3439F473652 /* QuadPayCheckoutError.h in Headers */ = {isa = PBXBuildFile; fileRef = F5A94539CE3266B744DC1CC7 /* QuadPayCheckoutError.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		7B42F80A280380BDBF22F39C /* QuadPayCheckoutResult.h in Headers */ = {isa = PBXBuildFile; fileRef = 58D6E18F5DA2A3F71A8498F0 /* QuadPayCheckoutResult.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		7B889E771CCF92915A4EE5AA /* QuadPayCheckoutResultParser.h in Headers */ = {isa = PBXBuildFile; fileRef = E64E6A6241C0D038A5B9BCF7 /* QuadPayCheckoutResultParser.h */; };
+		7E27C6DAE81002AC9138089F /* QuadPayCheckoutError.m in Sources */ = {isa = PBXBuildFile; fileRef = 891333BDE084AEE352F569AD /* QuadPayCheckoutError.m */; };
+		8484742D9A6CD4987C83C002 /* QuadPayVirtualCheckoutV2ViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = C1777BFC899C157BB922AEB4 /* QuadPayVirtualCheckoutV2ViewController.m */; };
+		953DC822FB178C408D110D90 /* QuadPayCheckoutPayment.h in Headers */ = {isa = PBXBuildFile; fileRef = F362A605B417D681BDE649A2 /* QuadPayCheckoutPayment.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		A6A4ED41473A6E6361FEE391 /* QuadPayTokenizedPayment.h in Headers */ = {isa = PBXBuildFile; fileRef = F50A8857766A82C7D18C038F /* QuadPayTokenizedPayment.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		AE64432FE4CF68E79C5D97A2 /* QuadPayVirtualCheckoutV2ViewController.h in Headers */ = {isa = PBXBuildFile; fileRef = 55DC01410FDE45C2812CF5E7 /* QuadPayVirtualCheckoutV2ViewController.h */; };
+		B732A50B4F453002AE867B50 /* QuadPayTokenizedPayment.m in Sources */ = {isa = PBXBuildFile; fileRef = 5C2872502ECF4DCEC651AC58 /* QuadPayTokenizedPayment.m */; };
+		B7888271CEF9F1498AB7D31C /* QuadPayCheckoutPayment.m in Sources */ = {isa = PBXBuildFile; fileRef = 69EA688F8274E8DD97069839 /* QuadPayCheckoutPayment.m */; };
 		BB0F0DE82889889A00D1F8C6 /* BundleFinder.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0F0DE52889889A00D1F8C6 /* BundleFinder.swift */; };
 		BB0F0DE92889889A00D1F8C6 /* AssetProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0F0DE62889889A00D1F8C6 /* AssetProvider.swift */; };
 		BB0F0DEA2889889A00D1F8C6 /* InfoWebViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0F0DE72889889A00D1F8C6 /* InfoWebViewController.swift */; };
@@ -80,6 +94,7 @@
 		BBFE02BF29718BE600453D9A /* PaymentWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = BBFE02BE29718BE600453D9A /* PaymentWidget.swift */; };
 		BBFE02C22971948100453D9A /* TimelapseGraphView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BBFE02C12971948100453D9A /* TimelapseGraphView.swift */; };
 		BBFE02C62971AA6700453D9A /* Factories.swift in Sources */ = {isa = PBXBuildFile; fileRef = BBFE02C52971AA6700453D9A /* Factories.swift */; };
+		E6F25CC22F72B78932F3FA5C /* QuadPayCheckoutResultTests.m in Sources */ = {isa = PBXBuildFile; fileRef = A3361BADA27D383E505A9360 /* QuadPayCheckoutResultTests.m */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -144,8 +159,17 @@
 		251EC4E9247313F900679E88 /* VirtualCheckoutSuccessfulMessage.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = VirtualCheckoutSuccessfulMessage.m; sourceTree = "<group>"; };
 		251EC4EC2473262200679E88 /* QuadPayURLBuilder.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = QuadPayURLBuilder.h; sourceTree = "<group>"; };
 		251EC4ED2473262200679E88 /* QuadPayURLBuilder.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = QuadPayURLBuilder.m; sourceTree = "<group>"; };
+		3BD5C1DE02AF6C0021389195 /* QuadPayVirtualCheckoutV2Tests.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = QuadPayVirtualCheckoutV2Tests.m; sourceTree = "<group>"; };
 		46789CD88D005844E7A0888A /* Pods_QuadPaySDK_QuadPaySDKTests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_QuadPaySDK_QuadPaySDKTests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		55DC01410FDE45C2812CF5E7 /* QuadPayVirtualCheckoutV2ViewController.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = QuadPayVirtualCheckoutV2ViewController.h; sourceTree = "<group>"; };
+		58D6E18F5DA2A3F71A8498F0 /* QuadPayCheckoutResult.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = QuadPayCheckoutResult.h; sourceTree = "<group>"; };
 		5B524FEEFC0D90EF79B8BEAE /* Pods-QuadPaySDK.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-QuadPaySDK.debug.xcconfig"; path = "Target Support Files/Pods-QuadPaySDK/Pods-QuadPaySDK.debug.xcconfig"; sourceTree = "<group>"; };
+		5C2872502ECF4DCEC651AC58 /* QuadPayTokenizedPayment.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = QuadPayTokenizedPayment.m; sourceTree = "<group>"; };
+		69EA688F8274E8DD97069839 /* QuadPayCheckoutPayment.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = QuadPayCheckoutPayment.m; sourceTree = "<group>"; };
+		891333BDE084AEE352F569AD /* QuadPayCheckoutError.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = QuadPayCheckoutError.m; sourceTree = "<group>"; };
+		98524D372BEC122C9982A63B /* QuadPayCheckoutResult.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = QuadPayCheckoutResult.m; sourceTree = "<group>"; };
+		A3361BADA27D383E505A9360 /* QuadPayCheckoutResultTests.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = QuadPayCheckoutResultTests.m; sourceTree = "<group>"; };
+		A793EC7D540B6B0173CF7817 /* QuadPayURLBuilderTests.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = QuadPayURLBuilderTests.m; sourceTree = "<group>"; };
 		BB0F0DE52889889A00D1F8C6 /* BundleFinder.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = BundleFinder.swift; sourceTree = "<group>"; };
 		BB0F0DE62889889A00D1F8C6 /* AssetProvider.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = AssetProvider.swift; sourceTree = "<group>"; };
 		BB0F0DE72889889A00D1F8C6 /* InfoWebViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = InfoWebViewController.swift; sourceTree = "<group>"; };
@@ -171,9 +195,15 @@
 		BBFE02BE29718BE600453D9A /* PaymentWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaymentWidget.swift; sourceTree = "<group>"; };
 		BBFE02C12971948100453D9A /* TimelapseGraphView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimelapseGraphView.swift; sourceTree = "<group>"; };
 		BBFE02C52971AA6700453D9A /* Factories.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Factories.swift; sourceTree = "<group>"; };
+		C12B2536AB1ABD41A5DC9DE7 /* QuadPayCheckoutResultParser.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = QuadPayCheckoutResultParser.m; sourceTree = "<group>"; };
+		C1777BFC899C157BB922AEB4 /* QuadPayVirtualCheckoutV2ViewController.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = QuadPayVirtualCheckoutV2ViewController.m; sourceTree = "<group>"; };
 		C8823BDD322D1B18A2BD11FF /* Pods_QuadPaySDK.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_QuadPaySDK.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		E38703EB1ABA8C4E66171D36 /* Pods-QuadPaySDK-QuadPaySDKTests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-QuadPaySDK-QuadPaySDKTests.release.xcconfig"; path = "Target Support Files/Pods-QuadPaySDK-QuadPaySDKTests/Pods-QuadPaySDK-QuadPaySDKTests.release.xcconfig"; sourceTree = "<group>"; };
+		E64E6A6241C0D038A5B9BCF7 /* QuadPayCheckoutResultParser.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = QuadPayCheckoutResultParser.h; sourceTree = "<group>"; };
 		EA22523FB2883B76B1974909 /* Pods-QuadPaySDK.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-QuadPaySDK.release.xcconfig"; path = "Target Support Files/Pods-QuadPaySDK/Pods-QuadPaySDK.release.xcconfig"; sourceTree = "<group>"; };
+		F362A605B417D681BDE649A2 /* QuadPayCheckoutPayment.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = QuadPayCheckoutPayment.h; sourceTree = "<group>"; };
+		F50A8857766A82C7D18C038F /* QuadPayTokenizedPayment.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = QuadPayTokenizedPayment.h; sourceTree = "<group>"; };
+		F5A94539CE3266B744DC1CC7 /* QuadPayCheckoutError.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = QuadPayCheckoutError.h; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -308,6 +338,16 @@
 				251EC4BF246B129100679E88 /* QuadPayCustomer.h */,
 				251EC4CD246C9E3900679E88 /* QuadPayCheckoutDetails.h */,
 				BBFE02C52971AA6700453D9A /* Factories.swift */,
+				58D6E18F5DA2A3F71A8498F0 /* QuadPayCheckoutResult.h */,
+				98524D372BEC122C9982A63B /* QuadPayCheckoutResult.m */,
+				F362A605B417D681BDE649A2 /* QuadPayCheckoutPayment.h */,
+				69EA688F8274E8DD97069839 /* QuadPayCheckoutPayment.m */,
+				F50A8857766A82C7D18C038F /* QuadPayTokenizedPayment.h */,
+				5C2872502ECF4DCEC651AC58 /* QuadPayTokenizedPayment.m */,
+				F5A94539CE3266B744DC1CC7 /* QuadPayCheckoutError.h */,
+				891333BDE084AEE352F569AD /* QuadPayCheckoutError.m */,
+				55DC01410FDE45C2812CF5E7 /* QuadPayVirtualCheckoutV2ViewController.h */,
+				C1777BFC899C157BB922AEB4 /* QuadPayVirtualCheckoutV2ViewController.m */,
 			);
 			path = QuadPaySDK;
 			sourceTree = "<group>";
@@ -318,6 +358,9 @@
 				251EC4D52472E51D00679E88 /* QuadPaySDKCheckoutTests.m */,
 				251EC4972469D64300679E88 /* QuadPaySDKVirtualCheckoutTests.m */,
 				251EC4992469D64300679E88 /* Info.plist */,
+				A793EC7D540B6B0173CF7817 /* QuadPayURLBuilderTests.m */,
+				A3361BADA27D383E505A9360 /* QuadPayCheckoutResultTests.m */,
+				3BD5C1DE02AF6C0021389195 /* QuadPayVirtualCheckoutV2Tests.m */,
 			);
 			path = QuadPaySDKTests;
 			sourceTree = "<group>";
@@ -333,6 +376,8 @@
 				251EC4DC2472EFDC00679E88 /* ExceptionMessage.m */,
 				251EC4DA2472EE9C00679E88 /* CheckoutSuccessfulMessage.m */,
 				251EC4D82472ED8400679E88 /* CheckoutSuccessfulMessage.h */,
+				E64E6A6241C0D038A5B9BCF7 /* QuadPayCheckoutResultParser.h */,
+				C12B2536AB1ABD41A5DC9DE7 /* QuadPayCheckoutResultParser.m */,
 			);
 			path = GatewayMessages;
 			sourceTree = "<group>";
@@ -428,6 +473,12 @@
 				251EC4C8246B19ED00679E88 /* QuadPayVirtualCheckoutDelegate.h in Headers */,
 				251EC4C0246B129100679E88 /* QuadPayCustomer.h in Headers */,
 				251EC4BE246B127F00679E88 /* QuadPayCardholder.h in Headers */,
+				7B42F80A280380BDBF22F39C /* QuadPayCheckoutResult.h in Headers */,
+				953DC822FB178C408D110D90 /* QuadPayCheckoutPayment.h in Headers */,
+				A6A4ED41473A6E6361FEE391 /* QuadPayTokenizedPayment.h in Headers */,
+				6E07DEADD388F3439F473652 /* QuadPayCheckoutError.h in Headers */,
+				7B889E771CCF92915A4EE5AA /* QuadPayCheckoutResultParser.h in Headers */,
+				AE64432FE4CF68E79C5D97A2 /* QuadPayVirtualCheckoutV2ViewController.h in Headers */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -629,6 +680,12 @@
 				BB0F0DEA2889889A00D1F8C6 /* InfoWebViewController.swift in Sources */,
 				106DA9C92A1230B500A7E2DC /* WidgetData.swift in Sources */,
 				BBFDDA9229B84C0D00DB5533 /* Widget.swift in Sources */,
+				1562E6C69A4028B240FA2200 /* QuadPayCheckoutResult.m in Sources */,
+				B7888271CEF9F1498AB7D31C /* QuadPayCheckoutPayment.m in Sources */,
+				B732A50B4F453002AE867B50 /* QuadPayTokenizedPayment.m in Sources */,
+				7E27C6DAE81002AC9138089F /* QuadPayCheckoutError.m in Sources */,
+				4AC859721FA0BD100AD7608D /* QuadPayCheckoutResultParser.m in Sources */,
+				8484742D9A6CD4987C83C002 /* QuadPayVirtualCheckoutV2ViewController.m in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -638,6 +695,9 @@
 			files = (
 				251EC4D62472E51D00679E88 /* QuadPaySDKCheckoutTests.m in Sources */,
 				251EC4982469D64300679E88 /* QuadPaySDKVirtualCheckoutTests.m in Sources */,
+				6126182407DED617BF846859 /* QuadPayURLBuilderTests.m in Sources */,
+				E6F25CC22F72B78932F3FA5C /* QuadPayCheckoutResultTests.m in Sources */,
+				57016671ACDBBC0839C23642 /* QuadPayVirtualCheckoutV2Tests.m in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

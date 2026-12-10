@@ -23,4 +23,8 @@ FOUNDATION_EXPORT const unsigned char QuadPaySDKVersionString[];
 #import <QuadPaySDK/QuadPayCard.h>
 #import <QuadPaySDK/QuadPayCardholder.h>
 #import <QuadPaySDK/QuadPayCheckoutDetails.h>
+#import <QuadPaySDK/QuadPayCheckoutResult.h>
+#import <QuadPaySDK/QuadPayCheckoutPayment.h>
+#import <QuadPaySDK/QuadPayTokenizedPayment.h>
+#import <QuadPaySDK/QuadPayCheckoutError.h>
 #import <QuadPaySDK/ExceptionMessage.h>
