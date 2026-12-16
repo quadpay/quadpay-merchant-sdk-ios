@@ -7,7 +7,7 @@
 //
 
 #import "SecondViewController.h"
-#import <QuadPaySDK/QuadPaySDK.h>
+@import QuadPayObjC;
 #import <WebKit/WebKit.h>
 
 @interface SecondViewController () <QuadPayVirtualCheckoutDelegate>
