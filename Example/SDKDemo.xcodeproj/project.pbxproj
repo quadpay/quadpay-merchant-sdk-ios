@@ -3,7 +3,7 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 54;
+	objectVersion = 60;
 	objects = {
 
 /* Begin PBXBuildFile section */
@@ -18,7 +18,7 @@
 		25EAE4AC247436430048BB8C /* SDKDemoTests.m in Sources */ = {isa = PBXBuildFile; fileRef = 25EAE4AB247436430048BB8C /* SDKDemoTests.m */; };
 		25EAE4B7247436430048BB8C /* SDKDemoUITests.m in Sources */ = {isa = PBXBuildFile; fileRef = 25EAE4B6247436430048BB8C /* SDKDemoUITests.m */; };
 		39FA4B1F286E70F9005956F0 /* WidgetViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 39FA4B1E286E70F9005956F0 /* WidgetViewController.swift */; };
-		90F3DA8430D2E98600CDBFF9 /* QuadPaySDK in Frameworks */ = {isa = PBXBuildFile; productRef = 90F3DA8330D2E98600CDBFF9 /* QuadPaySDK */; };
+		908CD70F30D30AA700C55118 /* QuadPaySDK in Frameworks */ = {isa = PBXBuildFile; productRef = 908CD70E30D30AA700C55118 /* QuadPaySDK */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -68,7 +68,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				90F3DA8430D2E98600CDBFF9 /* QuadPaySDK in Frameworks */,
+				908CD70F30D30AA700C55118 /* QuadPaySDK in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -182,7 +182,7 @@
 			);
 			name = SDKDemo;
 			packageProductDependencies = (
-				90F3DA8330D2E98600CDBFF9 /* QuadPaySDK */,
+				908CD70E30D30AA700C55118 /* QuadPaySDK */,
 			);
 			productName = SDKDemo;
 			productReference = 25EAE489247436410048BB8C /* SDKDemo.app */;
@@ -257,7 +257,7 @@
 			);
 			mainGroup = 25EAE480247436410048BB8C;
 			packageReferences = (
-				90F3DA8230D2E97C00CDBFF9 /* XCRemoteSwiftPackageReference "quadpay-merchant-sdk-ios" */,
+				908CD70D30D30A9200C55118 /* XCLocalSwiftPackageReference "../../quadpay-merchant-sdk-ios" */,
 			);
 			productRefGroup = 25EAE48A247436410048BB8C /* Products */;
 			projectDirPath = "";
@@ -639,21 +639,17 @@
 		};
 /* End XCConfigurationList section */
 
-/* Begin XCRemoteSwiftPackageReference section */
-		90F3DA8230D2E97C00CDBFF9 /* XCRemoteSwiftPackageReference "quadpay-merchant-sdk-ios" */ = {
-			isa = XCRemoteSwiftPackageReference;
-			repositoryURL = "https://github.com/quadpay/quadpay-merchant-sdk-ios";
-			requirement = {
-				kind = exactVersion;
-				version = "1.4.0-beta.1";
-			};
+/* Begin XCLocalSwiftPackageReference section */
+		908CD70D30D30A9200C55118 /* XCLocalSwiftPackageReference "../../quadpay-merchant-sdk-ios" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = "../../quadpay-merchant-sdk-ios";
 		};
-/* End XCRemoteSwiftPackageReference section */
+/* End XCLocalSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
-		90F3DA8330D2E98600CDBFF9 /* QuadPaySDK */ = {
+		908CD70E30D30AA700C55118 /* QuadPaySDK */ = {
 			isa = XCSwiftPackageProductDependency;
-			package = 90F3DA8230D2E97C00CDBFF9 /* XCRemoteSwiftPackageReference "quadpay-merchant-sdk-ios" */;
+			package = 908CD70D30D30A9200C55118 /* XCLocalSwiftPackageReference "../../quadpay-merchant-sdk-ios" */;
 			productName = QuadPaySDK;
 		};
 /* End XCSwiftPackageProductDependency section */
