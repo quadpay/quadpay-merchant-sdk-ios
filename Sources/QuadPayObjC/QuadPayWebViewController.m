@@ -11,11 +11,6 @@
 - (void)viewDidLoad
 {
     [super viewDidLoad];
-    if (@available(iOS 11.0, *)) {
-        // 'automaticallyAdjustsScrollViewInsets' is deprecated: first deprecated in iOS 11.0 - Use UIScrollView's contentInsetAdjustmentBehavior instead
-    } else {
-        self.automaticallyAdjustsScrollViewInsets = NO;
-    }
     WKWebViewConfiguration *configuration = [WKWebViewConfiguration new];
     WKUserContentController *controller = [WKUserContentController new];
     [controller addScriptMessageHandler:self name:@"quadpay"];
@@ -88,13 +83,6 @@
 - (void)webView:(WKWebView *)webView didFailNavigation:(WKNavigation *)navigation withError:(NSError *)error
 {
     [self loadErrorPage:error];
-}
-
-- (void)webViewDidFinishLoad:(UIWebView *)webView {
-    NSString *cssString = @"body { font-family: Helvetica; font-size: 50px }"; // 1
-    NSString *javascriptString = @"var style = document.createElement('style'); style.innerHTML = '%@'; document.head.appendChild(style)"; // 2
-    NSString *javascriptWithCSSString = [NSString stringWithFormat:javascriptString, cssString]; // 3
-    [webView stringByEvaluatingJavaScriptFromString:javascriptWithCSSString]; // 4
 }
 
 @end

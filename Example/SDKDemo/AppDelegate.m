@@ -7,7 +7,7 @@
 //
 
 #import "AppDelegate.h"
-#import <QuadPaySDK/QuadPaySDK.h>
+@import QuadPayObjC;
 
 @interface AppDelegate ()
 
