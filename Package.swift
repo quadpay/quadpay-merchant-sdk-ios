@@ -22,9 +22,15 @@ let package = Package(
             resources: [
                 .process("Media.xcassets"),
                 .copy("www"),
-                .process("Font"),
+                .copy("Font"),
                 .process("Configuration/QuadPaySDKProduction.plist")
             ]
+        ),
+        // Objective-C unit tests
+        .testTarget(
+            name: "QuadPayObjCTests",
+            dependencies: ["QuadPayObjC"],
+            path: "Tests/QuadPayObjCTests"
         )
     ]
 )
