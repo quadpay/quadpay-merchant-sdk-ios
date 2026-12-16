@@ -3,7 +3,7 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 54;
+	objectVersion = 60;
 	objects = {
 
 /* Begin PBXBuildFile section */
@@ -280,6 +280,9 @@
 				Base,
 			);
 			mainGroup = 25EAE480247436410048BB8C;
+			packageReferences = (
+				90F3DA7C30D2DD3000CDBFF9 /* XCLocalSwiftPackageReference "quadpay-merchant-sdk-ios" */,
+			);
 			productRefGroup = 25EAE48A247436410048BB8C /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
@@ -768,6 +771,13 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		90F3DA7C30D2DD3000CDBFF9 /* XCLocalSwiftPackageReference "quadpay-merchant-sdk-ios" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = "../../quadpay-merchant-sdk-ios";
+		};
+/* End XCLocalSwiftPackageReference section */
 	};
 	rootObject = 25EAE481247436410048BB8C /* Project object */;
 }
