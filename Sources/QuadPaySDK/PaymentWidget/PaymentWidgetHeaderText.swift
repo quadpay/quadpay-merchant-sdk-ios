@@ -86,7 +86,7 @@ extension PaymentWidgetHeaderText {
     func ReactNativeController() -> UIViewController {
      
             
-        var reactNativeController: UIViewController = (UIApplication.shared.windows.first(where: \.isKeyWindow)?.rootViewController)!
+        var reactNativeController: UIViewController = (UIApplication.shared.connectedScenes.compactMap { ($0 as? UIWindowScene)?.windows.first(where: \.isKeyWindow) }.first?.rootViewController)!
            
         while (reactNativeController.presentedViewController != nil) {
             reactNativeController = reactNativeController.presentedViewController!
