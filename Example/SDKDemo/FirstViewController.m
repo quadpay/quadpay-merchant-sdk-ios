@@ -7,7 +7,7 @@
 //
 
 #import "FirstViewController.h"
-#import <QuadPaySDK/QuadPaySDK.h>
+@import QuadPayObjC;
 
 @interface FirstViewController () <QuadPayCheckoutDelegate>
 

@@ -7,7 +7,7 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		1031DD9E7EB1FDCB95155213 /* Pods_SDKTestSwiftTests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 0C96989ADF417624F7F1AC49 /* Pods_SDKTestSwiftTests.framework */; };
+		90F3DA8530D2E98600CDBFF9 /* QuadPaySDK in Frameworks */ = {isa = PBXBuildFile; productRef = 90F3DA8430D2E98600CDBFF9 /* QuadPaySDK */; };
 		257F18252489405000891C81 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 257F18242489405000891C81 /* AppDelegate.swift */; };
 		257F18272489405000891C81 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 257F18262489405000891C81 /* SceneDelegate.swift */; };
 		257F18292489405000891C81 /* FirstViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 257F18282489405000891C81 /* FirstViewController.swift */; };
@@ -17,9 +17,6 @@
 		257F18332489405300891C81 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 257F18312489405300891C81 /* LaunchScreen.storyboard */; };
 		257F183E2489405300891C81 /* SDKTestSwiftTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 257F183D2489405300891C81 /* SDKTestSwiftTests.swift */; };
 		257F18492489405300891C81 /* SDKTestSwiftUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 257F18482489405300891C81 /* SDKTestSwiftUITests.swift */; };
-		257F18572489408900891C81 /* Podfile in Resources */ = {isa = PBXBuildFile; fileRef = 257F18562489408800891C81 /* Podfile */; };
-		2D2C54DCA24AB156C2199639 /* Pods_SDKTestSwift.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = C8B2468FF4CFD517C37A5CAF /* Pods_SDKTestSwift.framework */; };
-		7007A4077035845FD520695C /* Pods_SDKTestSwift_SDKTestSwiftUITests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = F1A8408A4C5CC1BA020D6FC1 /* Pods_SDKTestSwift_SDKTestSwiftUITests.framework */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -40,7 +37,6 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
-		0C96989ADF417624F7F1AC49 /* Pods_SDKTestSwiftTests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_SDKTestSwiftTests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		257F18212489405000891C81 /* SDKTestSwift.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SDKTestSwift.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		257F18242489405000891C81 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
 		257F18262489405000891C81 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
@@ -56,15 +52,6 @@
 		257F18442489405300891C81 /* SDKTestSwiftUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SDKTestSwiftUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		257F18482489405300891C81 /* SDKTestSwiftUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SDKTestSwiftUITests.swift; sourceTree = "<group>"; };
 		257F184A2489405300891C81 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
-		257F18562489408800891C81 /* Podfile */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = Podfile; sourceTree = "<group>"; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
-		342E3E72F361E3A5D8C03061 /* Pods-SDKTestSwift.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-SDKTestSwift.debug.xcconfig"; path = "Target Support Files/Pods-SDKTestSwift/Pods-SDKTestSwift.debug.xcconfig"; sourceTree = "<group>"; };
-		7269AC0507072513BB075E34 /* Pods-SDKTestSwift-SDKTestSwiftUITests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-SDKTestSwift-SDKTestSwiftUITests.debug.xcconfig"; path = "Target Support Files/Pods-SDKTestSwift-SDKTestSwiftUITests/Pods-SDKTestSwift-SDKTestSwiftUITests.debug.xcconfig"; sourceTree = "<group>"; };
-		7485D8BBC8EFFE404A186420 /* Pods-SDKTestSwift-SDKTestSwiftUITests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-SDKTestSwift-SDKTestSwiftUITests.release.xcconfig"; path = "Target Support Files/Pods-SDKTestSwift-SDKTestSwiftUITests/Pods-SDKTestSwift-SDKTestSwiftUITests.release.xcconfig"; sourceTree = "<group>"; };
-		868961C672A97B1F99EB6FF6 /* Pods-SDKTestSwiftTests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-SDKTestSwiftTests.release.xcconfig"; path = "Target Support Files/Pods-SDKTestSwiftTests/Pods-SDKTestSwiftTests.release.xcconfig"; sourceTree = "<group>"; };
-		B053C1D8FFF0B36BB3784783 /* Pods-SDKTestSwift.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-SDKTestSwift.release.xcconfig"; path = "Target Support Files/Pods-SDKTestSwift/Pods-SDKTestSwift.release.xcconfig"; sourceTree = "<group>"; };
-		C1B774903C1322C6C6A76085 /* Pods-SDKTestSwiftTests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-SDKTestSwiftTests.debug.xcconfig"; path = "Target Support Files/Pods-SDKTestSwiftTests/Pods-SDKTestSwiftTests.debug.xcconfig"; sourceTree = "<group>"; };
-		C8B2468FF4CFD517C37A5CAF /* Pods_SDKTestSwift.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_SDKTestSwift.framework; sourceTree = BUILT_PRODUCTS_DIR; };
-		F1A8408A4C5CC1BA020D6FC1 /* Pods_SDKTestSwift_SDKTestSwiftUITests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_SDKTestSwift_SDKTestSwiftUITests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -72,7 +59,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				2D2C54DCA24AB156C2199639 /* Pods_SDKTestSwift.framework in Frameworks */,
+				90F3DA8530D2E98600CDBFF9 /* QuadPaySDK in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -80,7 +67,6 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				1031DD9E7EB1FDCB95155213 /* Pods_SDKTestSwiftTests.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -88,7 +74,6 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				7007A4077035845FD520695C /* Pods_SDKTestSwift_SDKTestSwiftUITests.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -98,12 +83,10 @@
 		257F18182489405000891C81 = {
 			isa = PBXGroup;
 			children = (
-				257F18562489408800891C81 /* Podfile */,
 				257F18232489405000891C81 /* SDKTestSwift */,
 				257F183C2489405300891C81 /* SDKTestSwiftTests */,
 				257F18472489405300891C81 /* SDKTestSwiftUITests */,
 				257F18222489405000891C81 /* Products */,
-				EC065D5DB70765058AD47C22 /* Pods */,
 				41A068F1F126436E12CA6555 /* Frameworks */,
 			);
 			sourceTree = "<group>";
@@ -154,24 +137,8 @@
 		41A068F1F126436E12CA6555 /* Frameworks */ = {
 			isa = PBXGroup;
 			children = (
-				C8B2468FF4CFD517C37A5CAF /* Pods_SDKTestSwift.framework */,
-				F1A8408A4C5CC1BA020D6FC1 /* Pods_SDKTestSwift_SDKTestSwiftUITests.framework */,
-				0C96989ADF417624F7F1AC49 /* Pods_SDKTestSwiftTests.framework */,
 			);
 			name = Frameworks;
-			sourceTree = "<group>";
-		};
-		EC065D5DB70765058AD47C22 /* Pods */ = {
-			isa = PBXGroup;
-			children = (
-				342E3E72F361E3A5D8C03061 /* Pods-SDKTestSwift.debug.xcconfig */,
-				B053C1D8FFF0B36BB3784783 /* Pods-SDKTestSwift.release.xcconfig */,
-				7269AC0507072513BB075E34 /* Pods-SDKTestSwift-SDKTestSwiftUITests.debug.xcconfig */,
-				7485D8BBC8EFFE404A186420 /* Pods-SDKTestSwift-SDKTestSwiftUITests.release.xcconfig */,
-				C1B774903C1322C6C6A76085 /* Pods-SDKTestSwiftTests.debug.xcconfig */,
-				868961C672A97B1F99EB6FF6 /* Pods-SDKTestSwiftTests.release.xcconfig */,
-			);
-			path = Pods;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -181,17 +148,18 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 257F184D2489405300891C81 /* Build configuration list for PBXNativeTarget "SDKTestSwift" */;
 			buildPhases = (
-				5F9F164E9BCB3536A68AE7C6 /* [CP] Check Pods Manifest.lock */,
 				257F181D2489405000891C81 /* Sources */,
 				257F181E2489405000891C81 /* Frameworks */,
 				257F181F2489405000891C81 /* Resources */,
-				8D5F9950C201EC830FA9C4AE /* [CP] Embed Pods Frameworks */,
 			);
 			buildRules = (
 			);
 			dependencies = (
 			);
 			name = SDKTestSwift;
+			packageProductDependencies = (
+				90F3DA8430D2E98600CDBFF9 /* QuadPaySDK */,
+			);
 			productName = SDKTestSwift;
 			productReference = 257F18212489405000891C81 /* SDKTestSwift.app */;
 			productType = "com.apple.product-type.application";
@@ -200,7 +168,6 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 257F18502489405300891C81 /* Build configuration list for PBXNativeTarget "SDKTestSwiftTests" */;
 			buildPhases = (
-				E4C2800B1D2A34871C748895 /* [CP] Check Pods Manifest.lock */,
 				257F18352489405300891C81 /* Sources */,
 				257F18362489405300891C81 /* Frameworks */,
 				257F18372489405300891C81 /* Resources */,
@@ -219,11 +186,9 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 257F18532489405300891C81 /* Build configuration list for PBXNativeTarget "SDKTestSwiftUITests" */;
 			buildPhases = (
-				B5862C41F8592A60F493A78F /* [CP] Check Pods Manifest.lock */,
 				257F18402489405300891C81 /* Sources */,
 				257F18412489405300891C81 /* Frameworks */,
 				257F18422489405300891C81 /* Resources */,
-				2913EB56BB50D612F20AFF47 /* [CP] Embed Pods Frameworks */,
 			);
 			buildRules = (
 			);
@@ -267,6 +232,9 @@
 				Base,
 			);
 			mainGroup = 257F18182489405000891C81;
+			packageReferences = (
+				90F3DA8230D2E97C00CDBFF9 /* XCRemoteSwiftPackageReference "quadpay-merchant-sdk-ios" */,
+			);
 			productRefGroup = 257F18222489405000891C81 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
@@ -285,7 +253,6 @@
 			files = (
 				257F18332489405300891C81 /* LaunchScreen.storyboard in Resources */,
 				257F18302489405300891C81 /* Assets.xcassets in Resources */,
-				257F18572489408900891C81 /* Podfile in Resources */,
 				257F182E2489405000891C81 /* Main.storyboard in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -307,106 +274,6 @@
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXShellScriptBuildPhase section */
-		2913EB56BB50D612F20AFF47 /* [CP] Embed Pods Frameworks */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-SDKTestSwift-SDKTestSwiftUITests/Pods-SDKTestSwift-SDKTestSwiftUITests-frameworks-${CONFIGURATION}-input-files.xcfilelist",
-			);
-			name = "[CP] Embed Pods Frameworks";
-			outputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-SDKTestSwift-SDKTestSwiftUITests/Pods-SDKTestSwift-SDKTestSwiftUITests-frameworks-${CONFIGURATION}-output-files.xcfilelist",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-SDKTestSwift-SDKTestSwiftUITests/Pods-SDKTestSwift-SDKTestSwiftUITests-frameworks.sh\"\n";
-			showEnvVarsInLog = 0;
-		};
-		5F9F164E9BCB3536A68AE7C6 /* [CP] Check Pods Manifest.lock */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-			);
-			inputPaths = (
-				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
-				"${PODS_ROOT}/Manifest.lock",
-			);
-			name = "[CP] Check Pods Manifest.lock";
-			outputFileListPaths = (
-			);
-			outputPaths = (
-				"$(DERIVED_FILE_DIR)/Pods-SDKTestSwift-checkManifestLockResult.txt",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
-			showEnvVarsInLog = 0;
-		};
-		8D5F9950C201EC830FA9C4AE /* [CP] Embed Pods Frameworks */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-SDKTestSwift/Pods-SDKTestSwift-frameworks-${CONFIGURATION}-input-files.xcfilelist",
-			);
-			name = "[CP] Embed Pods Frameworks";
-			outputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-SDKTestSwift/Pods-SDKTestSwift-frameworks-${CONFIGURATION}-output-files.xcfilelist",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-SDKTestSwift/Pods-SDKTestSwift-frameworks.sh\"\n";
-			showEnvVarsInLog = 0;
-		};
-		B5862C41F8592A60F493A78F /* [CP] Check Pods Manifest.lock */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-			);
-			inputPaths = (
-				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
-				"${PODS_ROOT}/Manifest.lock",
-			);
-			name = "[CP] Check Pods Manifest.lock";
-			outputFileListPaths = (
-			);
-			outputPaths = (
-				"$(DERIVED_FILE_DIR)/Pods-SDKTestSwift-SDKTestSwiftUITests-checkManifestLockResult.txt",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
-			showEnvVarsInLog = 0;
-		};
-		E4C2800B1D2A34871C748895 /* [CP] Check Pods Manifest.lock */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-			);
-			inputPaths = (
-				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
-				"${PODS_ROOT}/Manifest.lock",
-			);
-			name = "[CP] Check Pods Manifest.lock";
-			outputFileListPaths = (
-			);
-			outputPaths = (
-				"$(DERIVED_FILE_DIR)/Pods-SDKTestSwiftTests-checkManifestLockResult.txt",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
-			showEnvVarsInLog = 0;
-		};
 /* End PBXShellScriptBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
@@ -522,7 +389,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 13.5;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
@@ -576,7 +443,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 13.5;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
 				SDKROOT = iphoneos;
@@ -588,13 +455,12 @@
 		};
 		257F184E2489405300891C81 /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 342E3E72F361E3A5D8C03061 /* Pods-SDKTestSwift.debug.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CODE_SIGN_STYLE = Automatic;
 				DEVELOPMENT_TEAM = F52B2ZHLGH;
 				INFOPLIST_FILE = SDKTestSwift/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -608,13 +474,12 @@
 		};
 		257F184F2489405300891C81 /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = B053C1D8FFF0B36BB3784783 /* Pods-SDKTestSwift.release.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CODE_SIGN_STYLE = Automatic;
 				DEVELOPMENT_TEAM = F52B2ZHLGH;
 				INFOPLIST_FILE = SDKTestSwift/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -628,14 +493,13 @@
 		};
 		257F18512489405300891C81 /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = C1B774903C1322C6C6A76085 /* Pods-SDKTestSwiftTests.debug.xcconfig */;
 			buildSettings = {
 				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
 				BUNDLE_LOADER = "$(TEST_HOST)";
 				CODE_SIGN_STYLE = Automatic;
 				DEVELOPMENT_TEAM = F52B2ZHLGH;
 				INFOPLIST_FILE = SDKTestSwiftTests/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 13.5;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -651,14 +515,13 @@
 		};
 		257F18522489405300891C81 /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 868961C672A97B1F99EB6FF6 /* Pods-SDKTestSwiftTests.release.xcconfig */;
 			buildSettings = {
 				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
 				BUNDLE_LOADER = "$(TEST_HOST)";
 				CODE_SIGN_STYLE = Automatic;
 				DEVELOPMENT_TEAM = F52B2ZHLGH;
 				INFOPLIST_FILE = SDKTestSwiftTests/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 13.5;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.6;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -674,7 +537,6 @@
 		};
 		257F18542489405300891C81 /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 7269AC0507072513BB075E34 /* Pods-SDKTestSwift-SDKTestSwiftUITests.debug.xcconfig */;
 			buildSettings = {
 				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
 				CODE_SIGN_STYLE = Automatic;
@@ -695,7 +557,6 @@
 		};
 		257F18552489405300891C81 /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 7485D8BBC8EFFE404A186420 /* Pods-SDKTestSwift-SDKTestSwiftUITests.release.xcconfig */;
 			buildSettings = {
 				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
 				CODE_SIGN_STYLE = Automatic;
@@ -754,6 +615,25 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		90F3DA8230D2E97C00CDBFF9 /* XCRemoteSwiftPackageReference "quadpay-merchant-sdk-ios" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/quadpay/quadpay-merchant-sdk-ios";
+			requirement = {
+				kind = exactVersion;
+				version = "1.4.0-beta.1";
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		90F3DA8430D2E98600CDBFF9 /* QuadPaySDK */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 90F3DA8230D2E97C00CDBFF9 /* XCRemoteSwiftPackageReference "quadpay-merchant-sdk-ios" */;
+			productName = QuadPaySDK;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 257F18192489405000891C81 /* Project object */;
 }
